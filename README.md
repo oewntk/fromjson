@@ -19,4 +19,4 @@ Project [fromjson](https://github.com/oewntk/fromjson)
 
 		<groupId>io.github.oewntk</groupId>
 		<artifactId>fromjson</artifactId>
-		<version>3.0.2</version>
+		<version>3.1.0</version>
