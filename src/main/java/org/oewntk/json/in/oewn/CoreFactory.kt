@@ -40,7 +40,7 @@ class CoreFactory(
             val allSenses = lexesAndSenses.asSequence().flatMap { it.second }
 
             // synsets
-            val synsetFiles = inDir.listFiles { f: File -> f.name.matches("(noun|verb|adj|adv).*\\.$fileext".toRegex()) }!!
+            val synsetFiles = inDir.listFiles { f: File -> f.name.matches("(noun|verb|adj|adv|name).*\\.$fileext".toRegex()) }!!
             val synsets = synsetFiles.map { file ->
                 if (verbose) Tracing.psInfo.printf("[File] %s%n", file)
                 val content = file.readText()
