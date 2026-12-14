@@ -11,6 +11,12 @@
       <excludeFolder url="file://$MODULE_DIR$/jsondata" />
       <excludeFolder url="file://$MODULE_DIR$/jsondata1" />
       <excludeFolder url="file://$MODULE_DIR$/jsonmodel" />
+      <excludeFolder url="file://$MODULE_DIR$/json_data_ja" />
+      <excludeFolder url="file://$MODULE_DIR$/json_data_vw" />
+      <excludeFolder url="file://$MODULE_DIR$/out-base" />
+      <excludeFolder url="file://$MODULE_DIR$/out-base_nids" />
+      <excludeFolder url="file://$MODULE_DIR$/out-plus" />
+      <excludeFolder url="file://$MODULE_DIR$/out-plus_nids" />
     </content>
   </component>
 </module>
